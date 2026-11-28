@@ -13,11 +13,14 @@
   </head>
   <body>
     <header class="topbar">
-      <a class="wordmark" href="#home" aria-label="Isaac Cardoso home">Isaac Cardoso<span>.</span></a>
-      <nav class="main-nav" role="tablist" aria-label="Portfolio sections">
+      <a class="wordmark" href="#home" data-select-tab="overview-tab" aria-label="Isaac Cardoso home">Isaac Cardoso</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Open navigation menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav class="main-nav" id="main-navigation" role="tablist" aria-label="Portfolio sections">
         <button class="nav-tab" id="overview-tab" role="tab" aria-controls="overview-panel" aria-selected="true" type="button">Overview</button>
         <button class="nav-tab" id="experience-tab" role="tab" aria-controls="experience-panel" aria-selected="false" type="button">Experience</button>
-        <button class="nav-tab" id="skills-tab" role="tab" aria-controls="skills-panel" aria-selected="false" type="button">Technologies</button>
+        <button class="nav-tab" id="skills-tab" role="tab" aria-controls="skills-panel" aria-selected="false" type="button">Technologies &amp; Systems</button>
         <button class="nav-tab" id="interests-tab" role="tab" aria-controls="interests-panel" aria-selected="false" type="button">Interests</button>
         <button class="nav-tab" id="resume-tab" role="tab" aria-controls="resume-panel" aria-selected="false" type="button">Resume</button>
       </nav>
@@ -25,7 +28,6 @@
     </header>
 
     <main id="home" class="page-shell">
-      <div class="tab-divider"><span>PORTFOLIO</span><span>SELECT A SECTION</span></div>
       <section class="tab-panel overview-panel" id="overview-panel" role="tabpanel" aria-labelledby="overview-tab">
       <section class="hero" aria-labelledby="intro-title">
         <div class="intro-copy">
@@ -97,7 +99,8 @@
 
       <section class="tab-panel content-section skills-section" id="skills-panel" role="tabpanel" aria-labelledby="skills-tab" hidden>
         <div class="section-heading">
-          <div><p class="eyebrow">Technologies &amp; Systems</p><h2 id="skills-title">Used in my <span>work</span></h2></div>
+          <div><h2 id="skills-title">Technologies &amp; Systems</h2></div>
+          <p>Development, integration &amp; infrastructure</p>
         </div>
         <div class="technology-list">
           <article class="technology-row"><h3>Programming</h3><p>Java <i>·</i> SQL <i>·</i> JavaScript</p></article>
